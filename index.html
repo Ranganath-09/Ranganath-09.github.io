@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="The personal portfolio of Ranganath Reddy (Sakra).">
+  <title>Sakra — personal portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home">Sakra</a>
+    <a class="header-link" href="#projects">Projects</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="constellation" aria-hidden="true">
+        <svg viewBox="0 0 750 500" role="presentation">
+          <g class="star-lines">
+            <path d="M166 265 269 245 359 265 427 199 396 129"/>
+            <path d="M427 199 484 248"/>
+            <path d="m359 265 30 93 37-66 58-43 50-115 55 2v50l-35 38-20 13-50 9"/>
+            <path d="m269 245 0 80-62 18m62-18 20 39 100-6"/>
+          </g>
+          <g class="stars">
+            <circle cx="166" cy="265" r="6"/><circle cx="269" cy="245" r="6"/>
+            <circle cx="359" cy="265" r="6"/><circle cx="396" cy="129" r="6"/>
+            <circle cx="484" cy="248" r="6"/><circle cx="534" cy="133" r="6"/>
+            <circle cx="207" cy="343" r="6"/><circle cx="289" cy="364" r="6"/>
+          </g>
+          <circle class="bright-star" cx="389" cy="358" r="6.5"/>
+        </svg>
+      </div>
+
+      <div class="hero-copy">
+        <h1 id="hero-title">hey I am <span>Sakra</span></h1>
+        <p class="real-name">Ranganath Reddy <span>my real name :P</span></p>
+        <p class="tagline">just a high resilience guy</p>
+        <a class="button" href="#connect">let's connect</a>
+      </div>
+    </section>
+
+    <section class="content-section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projects</h2>
+      </div>
+      <a class="project-card" href="https://github.com/Ranganath-09" target="_blank" rel="noreferrer">
+        <div class="project-info">
+          <h3>Marktml</h3>
+          <p>A lightweight Ruby compiler for turning Markdown into HTML.</p>
+          <ul class="tags" aria-label="Project tags">
+            <li>Ruby</li><li>Compiler</li><li>In Progress</li>
+          </ul>
+        </div>
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="connect">
+    <h2>Let's connect</h2>
+    <a class="footer-link" href="https://github.com/Ranganath-09" target="_blank" rel="noreferrer">GitHub</a>
+    <div class="footer-bottom">
+      <a class="wordmark" href="#home">Sakra</a>
+      <p>Made by Sakra.</p>
+      <p>© <span id="year"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

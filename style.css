@@ -1,0 +1,116 @@
+:root {
+  color-scheme: dark;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f0f0f0;
+  background: #000;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #000000;
+  line-height: 1.6;
+}
+
+a { color: #b7c9f0; }
+a:hover { color: #fff; }
+
+.site-header,
+main,
+.site-footer {
+  width: min(760px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-bottom: 1px solid #35415a;
+}
+
+.wordmark,
+.header-link { color: #f0f0f0; }
+
+.hero { padding: 34px 0 45px; }
+
+.constellation {
+  width: min(100%, 560px);
+  margin: 0 auto 22px;
+}
+
+.constellation svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.star-lines {
+  fill: none;
+  stroke: #cbd3df;
+  stroke-width: 1.5;
+}
+
+.stars { fill: #fff; }
+.bright-star { fill: #e33434; }
+
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 3.2rem);
+  line-height: 1.2;
+}
+
+.hero-copy h1 span { color: #b7c9f0; }
+.real-name { margin: 8px 0 0; }
+.real-name span, .tagline { color: #c0c6d1; }
+.tagline { margin: 4px 0 18px; }
+
+.button {
+  display: inline-block;
+  padding: 7px 12px;
+  border: 1px solid #7787a7;
+  border-radius: 3px;
+  background: transparent;
+  color: #f0f0f0;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.content-section { padding: 25px 0; }
+.section-heading h2, .site-footer h2 { margin: 0 0 14px; font-size: 1.5rem; }
+
+.project-card {
+  display: block;
+  padding: 16px;
+  border: 1px solid #35415a;
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-info h3 { margin: 0; }
+.project-info p { margin: 5px 0 12px; color: #c0c6d1; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.tags li { padding: 2px 8px; border: 1px solid #53617b; border-radius: 3px; font-size: .85rem; }
+.site-footer {
+  padding: 24px 0 12px;
+  border-top: 1px solid #35415a;
+}
+
+.site-footer h2 { margin-bottom: 6px; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 12px; margin-top: 30px; color: #c0c6d1; font-size: .9rem; }
+.footer-bottom p { margin: 0; }
+
+@media (max-width: 520px) {
+  .site-header, main, .site-footer { width: calc(100% - 28px); }
+  .hero { padding-top: 22px; }
+  .footer-bottom { flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
